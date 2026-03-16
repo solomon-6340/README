@@ -1,0 +1,2 @@
+# README
+# Soloh Portfolio  My personal web developer portfolio showcasing projects, skills, and client testimonials. Built with HTML, CSS, and JavaScript, fully responsive and mobile-friendly. Check out my work and get in touch via the contact form or social links.
